@@ -1,0 +1,23 @@
+Ten folder jest celowo prawie pusty.
+
+Wrzuc tutaj 4 biblioteki zewnetrzne wymagane do kompilacji (GLFW, GLAD, GLM, stb_image).
+Dokladna instrukcja krok po kroku znajduje sie w glownym README.md w sekcji "Krok 1".
+
+Docelowa struktura tego folderu:
+
+  libs/
+    glfw/
+      CMakeLists.txt
+      ... (reszta zrodel GLFW)
+    glad/
+      include/
+        glad/glad.h
+        KHR/khrplatform.h
+      src/
+        glad.c
+    glm/
+      glm/
+        glm.hpp
+        ... (reszta naglowkow GLM)
+    stb/
+      stb_image.h

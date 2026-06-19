@@ -1,0 +1,23 @@
+UWAGA: Ten folder MUSI zawierac nastepujace pliki obrazow, zanim program zadziala poprawnie
+(jesli pliku nie znajdzie, program i tak sie odpali - uzyje szarego zastepczego koloru i wypisze
+ostrzezenie w konsoli, ale dla pelnego efektu wizualnego wgraj wlasne zdjecia/tekstury):
+
+  floor.jpg     - tekstura podlogi (np. drewno/parkiet/plytki) - dobrze, jesli jest "bezszwowa" (seamless/tileable)
+  wall.jpg      - tekstura scian (tynk, tapeta, beton)
+  ceiling.jpg   - tekstura sufitu (moze byc proste bialo/jasny tynk)
+  wood.jpg      - drewno - uzywane na rame okna i biurko
+  fabric.jpg    - material tkaniny - uzywany na zaslony
+  metal.jpg     - metal - uzywany na lopatki wentylatora, lampe stojaca
+  globe.jpg     - mapa swiata (textura kuli ziemskiej) - uzywana na globus na biurku
+
+Wymagania techniczne:
+  - Format: JPG lub PNG
+  - Rozdzielczosc: wystarczy 512x512 lub 1024x1024 (wieksze beda dzialac, ale wolniej sie wczytuja)
+  - Tekstury "tileable" (powtarzajace sie bez szwu) wygladaja najlepiej na duzych plaszczyznach
+    jak podloga/sciany - mozesz znalezc darmowe na np. polyhaven.com, ambientcg.com, textures.com
+
+Po wgraniu plikow o DOKLADNIE takich nazwach jak wyzej, program automatycznie je wczyta
+(kod odwoluje sie do np. "textures/floor.jpg" w main.cpp).
+
+Jesli chcesz uzyc innych nazw plikow, zmien odpowiednie linie w funkcji main()
+w pliku src/main.cpp (sekcja "Tekstury").
